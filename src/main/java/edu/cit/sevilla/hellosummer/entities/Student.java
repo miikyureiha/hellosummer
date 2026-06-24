@@ -1,14 +1,13 @@
-package edu.cit.sevilla.hellosummer.Entities;
+package edu.cit.sevilla.hellosummer.entities;
 
 import jakarta.persistence.*;
 
 @Entity
 @Table( name = "users" )
-public class UserEntity {
-
+public class Student {
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
-    private long id;
+    private Long id;
 
     private String firstName;
     private String lastName;
@@ -16,7 +15,7 @@ public class UserEntity {
 
     private String password;
 
-    public UserEntity() {
+    public Student() {
     }
 
     public long getId() {

@@ -1,4 +1,4 @@
-package edu.cit.sevilla.hellosummer.Controller;
+package edu.cit.sevilla.hellosummer.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
